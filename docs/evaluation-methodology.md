@@ -47,3 +47,8 @@ Optional live evaluation captures raw findings and does not assert that the LLM 
 
 When usage is unavailable or a call fails, token totals are known lower bounds and
 `usage_unavailable_attempts` records the uncertainty. Partial successful-pass usage is retained.
+
+CLI reports also record model/provider selection, prompt and source hashes, dependency lock hash and
+installed SDK versions, optional CI revision, token rates and request limits. Never include API keys.
+Provider aliases may change upstream; hashes and explicit model selection improve repeatability but
+do not guarantee bit-identical hosted model output.

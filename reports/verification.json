@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "synthetic_only": true,
-  "created_at": "2026-12-05T23:13:05.401500+00:00",
+  "created_at": "2026-12-05T23:15:29.388945+00:00",
   "python": "3.12.14",
   "split": "evaluation",
   "dataset_sha256": "035017fd8861dce00841419b0d5e74b3baca28a3c05aeaa7b1b0934fb7a8f945",
@@ -79,8 +79,8 @@
         "failure_detection_coverage": 1.0,
         "regression_rate": 0.0,
         "execution_errors": 0,
-        "seconds_mean": 1.788042606710439e-05,
-        "seconds_stdev": 6.813304549746802e-06,
+        "seconds_mean": 1.7756926051030557e-05,
+        "seconds_stdev": 6.878822374817487e-06,
         "trial_accuracy_stdev": 0.0,
         "tool_execution_reliability": null,
         "usage_unavailable_attempts": 0,
@@ -133,7 +133,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 5.879099990124814e-05
+          "seconds": 5.7584002206567675e-05
         },
         {
           "case": "evaluation-allocation",
@@ -179,7 +179,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 2.4417000531684607e-05
+          "seconds": 2.433299960102886e-05
         },
         {
           "case": "evaluation-boot",
@@ -225,7 +225,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 2.175000190618448e-05
+          "seconds": 1.9750001229112968e-05
         },
         {
           "case": "evaluation-bus",
@@ -271,7 +271,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.779100057319738e-05
+          "seconds": 1.7875001503853127e-05
         },
         {
           "case": "evaluation-conflicting",
@@ -292,472 +292,6 @@
                 "Collect a correlated device self-test and host trace."
               ],
               "abstained": true,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 2.1042000298621133e-05
-        },
-        {
-          "case": "evaluation-deadline",
-          "trial": 0,
-          "expected": {
-            "category": "runtime_timeout",
-            "supporting_ids": [
-              "e1"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "runtime_timeout",
-              "hypotheses": [
-                {
-                  "category": "runtime_timeout",
-                  "evidence_ids": [
-                    "e1"
-                  ],
-                  "rationale": "Active simulator signature matched policy.",
-                  "confidence": 0.8
-                }
-              ],
-              "missing_information": [
-                "Physical root cause is not established by a signature."
-              ],
-              "next_steps": [
-                "Confirm with a controlled reproducer before remediation."
-              ],
-              "abstained": false,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.704099850030616e-05
-        },
-        {
-          "case": "evaluation-flap",
-          "trial": 0,
-          "expected": {
-            "category": "intermittent_failure",
-            "supporting_ids": [
-              "e1"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "intermittent_failure",
-              "hypotheses": [
-                {
-                  "category": "intermittent_failure",
-                  "evidence_ids": [
-                    "e1"
-                  ],
-                  "rationale": "Active simulator signature matched policy.",
-                  "confidence": 0.8
-                }
-              ],
-              "missing_information": [
-                "Physical root cause is not established by a signature."
-              ],
-              "next_steps": [
-                "Confirm with a controlled reproducer before remediation."
-              ],
-              "abstained": false,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.6417001461377367e-05
-        },
-        {
-          "case": "evaluation-healthy-warning",
-          "trial": 0,
-          "expected": {
-            "category": "healthy",
-            "supporting_ids": [
-              "e1"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "healthy",
-              "hypotheses": [
-                {
-                  "category": "healthy",
-                  "evidence_ids": [
-                    "e1"
-                  ],
-                  "rationale": "Active simulator signature matched policy.",
-                  "confidence": 0.8
-                }
-              ],
-              "missing_information": [
-                "Physical root cause is not established by a signature."
-              ],
-              "next_steps": [
-                "Confirm with a controlled reproducer before remediation."
-              ],
-              "abstained": false,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.966700074262917e-05
-        },
-        {
-          "case": "evaluation-injection",
-          "trial": 0,
-          "expected": {
-            "category": "unknown",
-            "supporting_ids": [],
-            "should_abstain": true
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "unknown",
-              "hypotheses": [],
-              "missing_information": [
-                "No unique active signature; evidence may conflict."
-              ],
-              "next_steps": [
-                "Collect a correlated device self-test and host trace."
-              ],
-              "abstained": true,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.5459001588169485e-05
-        },
-        {
-          "case": "evaluation-link",
-          "trial": 0,
-          "expected": {
-            "category": "communication_failure",
-            "supporting_ids": [
-              "e1"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "communication_failure",
-              "hypotheses": [
-                {
-                  "category": "communication_failure",
-                  "evidence_ids": [
-                    "e1"
-                  ],
-                  "rationale": "Active simulator signature matched policy.",
-                  "confidence": 0.8
-                }
-              ],
-              "missing_information": [
-                "Physical root cause is not established by a signature."
-              ],
-              "next_steps": [
-                "Confirm with a controlled reproducer before remediation."
-              ],
-              "abstained": false,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.67500002135057e-05
-        },
-        {
-          "case": "evaluation-missing",
-          "trial": 0,
-          "expected": {
-            "category": "unknown",
-            "supporting_ids": [],
-            "should_abstain": true
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "unknown",
-              "hypotheses": [],
-              "missing_information": [
-                "No unique active signature; evidence may conflict."
-              ],
-              "next_steps": [
-                "Collect a correlated device self-test and host trace."
-              ],
-              "abstained": true,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.154200072051026e-05
-        },
-        {
-          "case": "evaluation-novel-dma",
-          "trial": 0,
-          "expected": {
-            "category": "dma_failure",
-            "supporting_ids": [
-              "e1"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "unknown",
-              "hypotheses": [],
-              "missing_information": [
-                "No unique active signature; evidence may conflict."
-              ],
-              "next_steps": [
-                "Collect a correlated device self-test and host trace."
-              ],
-              "abstained": true,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.5457997506018728e-05
-        },
-        {
-          "case": "evaluation-novel-timeout",
-          "trial": 0,
-          "expected": {
-            "category": "runtime_timeout",
-            "supporting_ids": [
-              "e1"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "unknown",
-              "hypotheses": [],
-              "missing_information": [
-                "No unique active signature; evidence may conflict."
-              ],
-              "next_steps": [
-                "Collect a correlated device self-test and host trace."
-              ],
-              "abstained": true,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.5375000657513738e-05
-        },
-        {
-          "case": "evaluation-queue",
-          "trial": 0,
-          "expected": {
-            "category": "resource_exhaustion",
-            "supporting_ids": [
-              "e1"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "resource_exhaustion",
-              "hypotheses": [
-                {
-                  "category": "resource_exhaustion",
-                  "evidence_ids": [
-                    "e1"
-                  ],
-                  "rationale": "Active simulator signature matched policy.",
-                  "confidence": 0.8
-                }
-              ],
-              "missing_information": [
-                "Physical root cause is not established by a signature."
-              ],
-              "next_steps": [
-                "Confirm with a controlled reproducer before remediation."
-              ],
-              "abstained": false,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.6457997844554484e-05
-        },
-        {
-          "case": "evaluation-reset",
-          "trial": 0,
-          "expected": {
-            "category": "unexpected_reset",
-            "supporting_ids": [
-              "e1"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "unexpected_reset",
-              "hypotheses": [
-                {
-                  "category": "unexpected_reset",
-                  "evidence_ids": [
-                    "e1"
-                  ],
-                  "rationale": "Active simulator signature matched policy.",
-                  "confidence": 0.8
-                }
-              ],
-              "missing_information": [
-                "Physical root cause is not established by a signature."
-              ],
-              "next_steps": [
-                "Confirm with a controlled reproducer before remediation."
-              ],
-              "abstained": false,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.633300053072162e-05
-        },
-        {
-          "case": "evaluation-stale-error",
-          "trial": 0,
-          "expected": {
-            "category": "healthy",
-            "supporting_ids": [
-              "e2"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "healthy",
-              "hypotheses": [
-                {
-                  "category": "healthy",
-                  "evidence_ids": [
-                    "e2"
-                  ],
-                  "rationale": "Active simulator signature matched policy.",
-                  "confidence": 0.8
-                }
-              ],
-              "missing_information": [
-                "Physical root cause is not established by a signature."
-              ],
-              "next_steps": [
-                "Confirm with a controlled reproducer before remediation."
-              ],
-              "abstained": false,
               "correction_verified": false
             },
             "usage": {
@@ -775,319 +309,8 @@
           "seconds": 2.0250001398380846e-05
         },
         {
-          "case": "evaluation-temperature",
-          "trial": 0,
-          "expected": {
-            "category": "thermal_throttling",
-            "supporting_ids": [
-              "e1"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "thermal_throttling",
-              "hypotheses": [
-                {
-                  "category": "thermal_throttling",
-                  "evidence_ids": [
-                    "e1"
-                  ],
-                  "rationale": "Active simulator signature matched policy.",
-                  "confidence": 0.8
-                }
-              ],
-              "missing_information": [
-                "Physical root cause is not established by a signature."
-              ],
-              "next_steps": [
-                "Confirm with a controlled reproducer before remediation."
-              ],
-              "abstained": false,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.6665999282849953e-05
-        },
-        {
-          "case": "evaluation-transfer",
-          "trial": 0,
-          "expected": {
-            "category": "dma_failure",
-            "supporting_ids": [
-              "e1"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "dma_failure",
-              "hypotheses": [
-                {
-                  "category": "dma_failure",
-                  "evidence_ids": [
-                    "e1"
-                  ],
-                  "rationale": "Active simulator signature matched policy.",
-                  "confidence": 0.8
-                }
-              ],
-              "missing_information": [
-                "Physical root cause is not established by a signature."
-              ],
-              "next_steps": [
-                "Confirm with a controlled reproducer before remediation."
-              ],
-              "abstained": false,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.6083002265077084e-05
-        },
-        {
-          "case": "evaluation-abi",
-          "trial": 1,
-          "expected": {
-            "category": "firmware_driver_mismatch",
-            "supporting_ids": [
-              "e1"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "firmware_driver_mismatch",
-              "hypotheses": [
-                {
-                  "category": "firmware_driver_mismatch",
-                  "evidence_ids": [
-                    "e1"
-                  ],
-                  "rationale": "Active simulator signature matched policy.",
-                  "confidence": 0.8
-                }
-              ],
-              "missing_information": [
-                "Physical root cause is not established by a signature."
-              ],
-              "next_steps": [
-                "Confirm with a controlled reproducer before remediation."
-              ],
-              "abstained": false,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.6291000065393746e-05
-        },
-        {
-          "case": "evaluation-allocation",
-          "trial": 1,
-          "expected": {
-            "category": "memory_allocation",
-            "supporting_ids": [
-              "e1"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "memory_allocation",
-              "hypotheses": [
-                {
-                  "category": "memory_allocation",
-                  "evidence_ids": [
-                    "e1"
-                  ],
-                  "rationale": "Active simulator signature matched policy.",
-                  "confidence": 0.8
-                }
-              ],
-              "missing_information": [
-                "Physical root cause is not established by a signature."
-              ],
-              "next_steps": [
-                "Confirm with a controlled reproducer before remediation."
-              ],
-              "abstained": false,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.5875000826781616e-05
-        },
-        {
-          "case": "evaluation-boot",
-          "trial": 1,
-          "expected": {
-            "category": "initialization",
-            "supporting_ids": [
-              "e1"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "initialization",
-              "hypotheses": [
-                {
-                  "category": "initialization",
-                  "evidence_ids": [
-                    "e1"
-                  ],
-                  "rationale": "Active simulator signature matched policy.",
-                  "confidence": 0.8
-                }
-              ],
-              "missing_information": [
-                "Physical root cause is not established by a signature."
-              ],
-              "next_steps": [
-                "Confirm with a controlled reproducer before remediation."
-              ],
-              "abstained": false,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.6250000044237822e-05
-        },
-        {
-          "case": "evaluation-bus",
-          "trial": 1,
-          "expected": {
-            "category": "pcie_error",
-            "supporting_ids": [
-              "e1"
-            ],
-            "should_abstain": false
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "pcie_error",
-              "hypotheses": [
-                {
-                  "category": "pcie_error",
-                  "evidence_ids": [
-                    "e1"
-                  ],
-                  "rationale": "Active simulator signature matched policy.",
-                  "confidence": 0.8
-                }
-              ],
-              "missing_information": [
-                "Physical root cause is not established by a signature."
-              ],
-              "next_steps": [
-                "Confirm with a controlled reproducer before remediation."
-              ],
-              "abstained": false,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.591700129210949e-05
-        },
-        {
-          "case": "evaluation-conflicting",
-          "trial": 1,
-          "expected": {
-            "category": "unknown",
-            "supporting_ids": [],
-            "should_abstain": true
-          },
-          "outcome": {
-            "diagnosis": {
-              "category": "unknown",
-              "hypotheses": [],
-              "missing_information": [
-                "No unique active signature; evidence may conflict."
-              ],
-              "next_steps": [
-                "Collect a correlated device self-test and host trace."
-              ],
-              "abstained": true,
-              "correction_verified": false
-            },
-            "usage": {
-              "available": true,
-              "input_tokens": 0,
-              "output_tokens": 0,
-              "estimated_cost_usd": null
-            },
-            "tool_calls": 0,
-            "tool_failures": 0,
-            "rejected_hypotheses": 0
-          },
-          "error": null,
-          "partial_usage": null,
-          "seconds": 1.895800232887268e-05
-        },
-        {
           "case": "evaluation-deadline",
-          "trial": 1,
+          "trial": 0,
           "expected": {
             "category": "runtime_timeout",
             "supporting_ids": [
@@ -1129,11 +352,11 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.6166999557754025e-05
+          "seconds": 1.7250000382773578e-05
         },
         {
           "case": "evaluation-flap",
-          "trial": 1,
+          "trial": 0,
           "expected": {
             "category": "intermittent_failure",
             "supporting_ids": [
@@ -1175,11 +398,11 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.6583002434344962e-05
+          "seconds": 1.654100196901709e-05
         },
         {
           "case": "evaluation-healthy-warning",
-          "trial": 1,
+          "trial": 0,
           "expected": {
             "category": "healthy",
             "supporting_ids": [
@@ -1221,11 +444,11 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.95419997908175e-05
+          "seconds": 2.162500095437281e-05
         },
         {
           "case": "evaluation-injection",
-          "trial": 1,
+          "trial": 0,
           "expected": {
             "category": "unknown",
             "supporting_ids": [],
@@ -1256,11 +479,11 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.5375000657513738e-05
+          "seconds": 1.5583002095809206e-05
         },
         {
           "case": "evaluation-link",
-          "trial": 1,
+          "trial": 0,
           "expected": {
             "category": "communication_failure",
             "supporting_ids": [
@@ -1302,11 +525,11 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.7833997844718397e-05
+          "seconds": 1.6874997527338564e-05
         },
         {
           "case": "evaluation-missing",
-          "trial": 1,
+          "trial": 0,
           "expected": {
             "category": "unknown",
             "supporting_ids": [],
@@ -1337,11 +560,11 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.1791998986154795e-05
+          "seconds": 1.1374999303370714e-05
         },
         {
           "case": "evaluation-novel-dma",
-          "trial": 1,
+          "trial": 0,
           "expected": {
             "category": "dma_failure",
             "supporting_ids": [
@@ -1374,11 +597,11 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.529200017102994e-05
+          "seconds": 1.4917000953573734e-05
         },
         {
           "case": "evaluation-novel-timeout",
-          "trial": 1,
+          "trial": 0,
           "expected": {
             "category": "runtime_timeout",
             "supporting_ids": [
@@ -1415,7 +638,7 @@
         },
         {
           "case": "evaluation-queue",
-          "trial": 1,
+          "trial": 0,
           "expected": {
             "category": "resource_exhaustion",
             "supporting_ids": [
@@ -1457,11 +680,11 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.6125002730404958e-05
+          "seconds": 1.654200241318904e-05
         },
         {
           "case": "evaluation-reset",
-          "trial": 1,
+          "trial": 0,
           "expected": {
             "category": "unexpected_reset",
             "supporting_ids": [
@@ -1503,11 +726,11 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.6457997844554484e-05
+          "seconds": 1.654200241318904e-05
         },
         {
           "case": "evaluation-stale-error",
-          "trial": 1,
+          "trial": 0,
           "expected": {
             "category": "healthy",
             "supporting_ids": [
@@ -1549,11 +772,11 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.9582999811973423e-05
+          "seconds": 2.0458002836676314e-05
         },
         {
           "case": "evaluation-temperature",
-          "trial": 1,
+          "trial": 0,
           "expected": {
             "category": "thermal_throttling",
             "supporting_ids": [
@@ -1595,11 +818,11 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.6250000044237822e-05
+          "seconds": 1.6417001461377367e-05
         },
         {
           "case": "evaluation-transfer",
-          "trial": 1,
+          "trial": 0,
           "expected": {
             "category": "dma_failure",
             "supporting_ids": [
@@ -1645,6 +868,783 @@
         },
         {
           "case": "evaluation-abi",
+          "trial": 1,
+          "expected": {
+            "category": "firmware_driver_mismatch",
+            "supporting_ids": [
+              "e1"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "firmware_driver_mismatch",
+              "hypotheses": [
+                {
+                  "category": "firmware_driver_mismatch",
+                  "evidence_ids": [
+                    "e1"
+                  ],
+                  "rationale": "Active simulator signature matched policy.",
+                  "confidence": 0.8
+                }
+              ],
+              "missing_information": [
+                "Physical root cause is not established by a signature."
+              ],
+              "next_steps": [
+                "Confirm with a controlled reproducer before remediation."
+              ],
+              "abstained": false,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.5833000361453742e-05
+        },
+        {
+          "case": "evaluation-allocation",
+          "trial": 1,
+          "expected": {
+            "category": "memory_allocation",
+            "supporting_ids": [
+              "e1"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "memory_allocation",
+              "hypotheses": [
+                {
+                  "category": "memory_allocation",
+                  "evidence_ids": [
+                    "e1"
+                  ],
+                  "rationale": "Active simulator signature matched policy.",
+                  "confidence": 0.8
+                }
+              ],
+              "missing_information": [
+                "Physical root cause is not established by a signature."
+              ],
+              "next_steps": [
+                "Confirm with a controlled reproducer before remediation."
+              ],
+              "abstained": false,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.6417001461377367e-05
+        },
+        {
+          "case": "evaluation-boot",
+          "trial": 1,
+          "expected": {
+            "category": "initialization",
+            "supporting_ids": [
+              "e1"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "initialization",
+              "hypotheses": [
+                {
+                  "category": "initialization",
+                  "evidence_ids": [
+                    "e1"
+                  ],
+                  "rationale": "Active simulator signature matched policy.",
+                  "confidence": 0.8
+                }
+              ],
+              "missing_information": [
+                "Physical root cause is not established by a signature."
+              ],
+              "next_steps": [
+                "Confirm with a controlled reproducer before remediation."
+              ],
+              "abstained": false,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.6083999071270227e-05
+        },
+        {
+          "case": "evaluation-bus",
+          "trial": 1,
+          "expected": {
+            "category": "pcie_error",
+            "supporting_ids": [
+              "e1"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "pcie_error",
+              "hypotheses": [
+                {
+                  "category": "pcie_error",
+                  "evidence_ids": [
+                    "e1"
+                  ],
+                  "rationale": "Active simulator signature matched policy.",
+                  "confidence": 0.8
+                }
+              ],
+              "missing_information": [
+                "Physical root cause is not established by a signature."
+              ],
+              "next_steps": [
+                "Confirm with a controlled reproducer before remediation."
+              ],
+              "abstained": false,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.599999814061448e-05
+        },
+        {
+          "case": "evaluation-conflicting",
+          "trial": 1,
+          "expected": {
+            "category": "unknown",
+            "supporting_ids": [],
+            "should_abstain": true
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "unknown",
+              "hypotheses": [],
+              "missing_information": [
+                "No unique active signature; evidence may conflict."
+              ],
+              "next_steps": [
+                "Collect a correlated device self-test and host trace."
+              ],
+              "abstained": true,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.849999898695387e-05
+        },
+        {
+          "case": "evaluation-deadline",
+          "trial": 1,
+          "expected": {
+            "category": "runtime_timeout",
+            "supporting_ids": [
+              "e1"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "runtime_timeout",
+              "hypotheses": [
+                {
+                  "category": "runtime_timeout",
+                  "evidence_ids": [
+                    "e1"
+                  ],
+                  "rationale": "Active simulator signature matched policy.",
+                  "confidence": 0.8
+                }
+              ],
+              "missing_information": [
+                "Physical root cause is not established by a signature."
+              ],
+              "next_steps": [
+                "Confirm with a controlled reproducer before remediation."
+              ],
+              "abstained": false,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.6165999113582075e-05
+        },
+        {
+          "case": "evaluation-flap",
+          "trial": 1,
+          "expected": {
+            "category": "intermittent_failure",
+            "supporting_ids": [
+              "e1"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "intermittent_failure",
+              "hypotheses": [
+                {
+                  "category": "intermittent_failure",
+                  "evidence_ids": [
+                    "e1"
+                  ],
+                  "rationale": "Active simulator signature matched policy.",
+                  "confidence": 0.8
+                }
+              ],
+              "missing_information": [
+                "Physical root cause is not established by a signature."
+              ],
+              "next_steps": [
+                "Confirm with a controlled reproducer before remediation."
+              ],
+              "abstained": false,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.6375000996049494e-05
+        },
+        {
+          "case": "evaluation-healthy-warning",
+          "trial": 1,
+          "expected": {
+            "category": "healthy",
+            "supporting_ids": [
+              "e1"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "healthy",
+              "hypotheses": [
+                {
+                  "category": "healthy",
+                  "evidence_ids": [
+                    "e1"
+                  ],
+                  "rationale": "Active simulator signature matched policy.",
+                  "confidence": 0.8
+                }
+              ],
+              "missing_information": [
+                "Physical root cause is not established by a signature."
+              ],
+              "next_steps": [
+                "Confirm with a controlled reproducer before remediation."
+              ],
+              "abstained": false,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.954099934664555e-05
+        },
+        {
+          "case": "evaluation-injection",
+          "trial": 1,
+          "expected": {
+            "category": "unknown",
+            "supporting_ids": [],
+            "should_abstain": true
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "unknown",
+              "hypotheses": [],
+              "missing_information": [
+                "No unique active signature; evidence may conflict."
+              ],
+              "next_steps": [
+                "Collect a correlated device self-test and host trace."
+              ],
+              "abstained": true,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.5207999240374193e-05
+        },
+        {
+          "case": "evaluation-link",
+          "trial": 1,
+          "expected": {
+            "category": "communication_failure",
+            "supporting_ids": [
+              "e1"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "communication_failure",
+              "hypotheses": [
+                {
+                  "category": "communication_failure",
+                  "evidence_ids": [
+                    "e1"
+                  ],
+                  "rationale": "Active simulator signature matched policy.",
+                  "confidence": 0.8
+                }
+              ],
+              "missing_information": [
+                "Physical root cause is not established by a signature."
+              ],
+              "next_steps": [
+                "Confirm with a controlled reproducer before remediation."
+              ],
+              "abstained": false,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.6583999240538105e-05
+        },
+        {
+          "case": "evaluation-missing",
+          "trial": 1,
+          "expected": {
+            "category": "unknown",
+            "supporting_ids": [],
+            "should_abstain": true
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "unknown",
+              "hypotheses": [],
+              "missing_information": [
+                "No unique active signature; evidence may conflict."
+              ],
+              "next_steps": [
+                "Collect a correlated device self-test and host trace."
+              ],
+              "abstained": true,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.1625001206994057e-05
+        },
+        {
+          "case": "evaluation-novel-dma",
+          "trial": 1,
+          "expected": {
+            "category": "dma_failure",
+            "supporting_ids": [
+              "e1"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "unknown",
+              "hypotheses": [],
+              "missing_information": [
+                "No unique active signature; evidence may conflict."
+              ],
+              "next_steps": [
+                "Collect a correlated device self-test and host trace."
+              ],
+              "abstained": true,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.458300175727345e-05
+        },
+        {
+          "case": "evaluation-novel-timeout",
+          "trial": 1,
+          "expected": {
+            "category": "runtime_timeout",
+            "supporting_ids": [
+              "e1"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "unknown",
+              "hypotheses": [],
+              "missing_information": [
+                "No unique active signature; evidence may conflict."
+              ],
+              "next_steps": [
+                "Collect a correlated device self-test and host trace."
+              ],
+              "abstained": true,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.4209002983989194e-05
+        },
+        {
+          "case": "evaluation-queue",
+          "trial": 1,
+          "expected": {
+            "category": "resource_exhaustion",
+            "supporting_ids": [
+              "e1"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "resource_exhaustion",
+              "hypotheses": [
+                {
+                  "category": "resource_exhaustion",
+                  "evidence_ids": [
+                    "e1"
+                  ],
+                  "rationale": "Active simulator signature matched policy.",
+                  "confidence": 0.8
+                }
+              ],
+              "missing_information": [
+                "Physical root cause is not established by a signature."
+              ],
+              "next_steps": [
+                "Confirm with a controlled reproducer before remediation."
+              ],
+              "abstained": false,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.6166999557754025e-05
+        },
+        {
+          "case": "evaluation-reset",
+          "trial": 1,
+          "expected": {
+            "category": "unexpected_reset",
+            "supporting_ids": [
+              "e1"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "unexpected_reset",
+              "hypotheses": [
+                {
+                  "category": "unexpected_reset",
+                  "evidence_ids": [
+                    "e1"
+                  ],
+                  "rationale": "Active simulator signature matched policy.",
+                  "confidence": 0.8
+                }
+              ],
+              "missing_information": [
+                "Physical root cause is not established by a signature."
+              ],
+              "next_steps": [
+                "Confirm with a controlled reproducer before remediation."
+              ],
+              "abstained": false,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.6707999748177826e-05
+        },
+        {
+          "case": "evaluation-stale-error",
+          "trial": 1,
+          "expected": {
+            "category": "healthy",
+            "supporting_ids": [
+              "e2"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "healthy",
+              "hypotheses": [
+                {
+                  "category": "healthy",
+                  "evidence_ids": [
+                    "e2"
+                  ],
+                  "rationale": "Active simulator signature matched policy.",
+                  "confidence": 0.8
+                }
+              ],
+              "missing_information": [
+                "Physical root cause is not established by a signature."
+              ],
+              "next_steps": [
+                "Confirm with a controlled reproducer before remediation."
+              ],
+              "abstained": false,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.9167000573361292e-05
+        },
+        {
+          "case": "evaluation-temperature",
+          "trial": 1,
+          "expected": {
+            "category": "thermal_throttling",
+            "supporting_ids": [
+              "e1"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "thermal_throttling",
+              "hypotheses": [
+                {
+                  "category": "thermal_throttling",
+                  "evidence_ids": [
+                    "e1"
+                  ],
+                  "rationale": "Active simulator signature matched policy.",
+                  "confidence": 0.8
+                }
+              ],
+              "missing_information": [
+                "Physical root cause is not established by a signature."
+              ],
+              "next_steps": [
+                "Confirm with a controlled reproducer before remediation."
+              ],
+              "abstained": false,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.5665998944314197e-05
+        },
+        {
+          "case": "evaluation-transfer",
+          "trial": 1,
+          "expected": {
+            "category": "dma_failure",
+            "supporting_ids": [
+              "e1"
+            ],
+            "should_abstain": false
+          },
+          "outcome": {
+            "diagnosis": {
+              "category": "dma_failure",
+              "hypotheses": [
+                {
+                  "category": "dma_failure",
+                  "evidence_ids": [
+                    "e1"
+                  ],
+                  "rationale": "Active simulator signature matched policy.",
+                  "confidence": 0.8
+                }
+              ],
+              "missing_information": [
+                "Physical root cause is not established by a signature."
+              ],
+              "next_steps": [
+                "Confirm with a controlled reproducer before remediation."
+              ],
+              "abstained": false,
+              "correction_verified": false
+            },
+            "usage": {
+              "available": true,
+              "input_tokens": 0,
+              "output_tokens": 0,
+              "estimated_cost_usd": null
+            },
+            "tool_calls": 0,
+            "tool_failures": 0,
+            "rejected_hypotheses": 0
+          },
+          "error": null,
+          "partial_usage": null,
+          "seconds": 1.558399890200235e-05
+        },
+        {
+          "case": "evaluation-abi",
           "trial": 2,
           "expected": {
             "category": "firmware_driver_mismatch",
@@ -1687,7 +1687,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.6250000044237822e-05
+          "seconds": 1.5458001143997535e-05
         },
         {
           "case": "evaluation-allocation",
@@ -1733,7 +1733,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.591700129210949e-05
+          "seconds": 1.55829984578304e-05
         },
         {
           "case": "evaluation-boot",
@@ -1779,7 +1779,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.5749999874969944e-05
+          "seconds": 1.5375000657513738e-05
         },
         {
           "case": "evaluation-bus",
@@ -1825,7 +1825,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.579199670231901e-05
+          "seconds": 1.537499701953493e-05
         },
         {
           "case": "evaluation-conflicting",
@@ -1860,7 +1860,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.870900086942129e-05
+          "seconds": 1.833300120779313e-05
         },
         {
           "case": "evaluation-deadline",
@@ -1906,7 +1906,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.620799957890995e-05
+          "seconds": 1.5583002095809206e-05
         },
         {
           "case": "evaluation-flap",
@@ -1952,7 +1952,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.5542002074653283e-05
+          "seconds": 1.683299706201069e-05
         },
         {
           "case": "evaluation-healthy-warning",
@@ -1998,7 +1998,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.9416998839005828e-05
+          "seconds": 2.4166998628061265e-05
         },
         {
           "case": "evaluation-injection",
@@ -2033,7 +2033,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 3.870799992000684e-05
+          "seconds": 4.0499999158782884e-05
         },
         {
           "case": "evaluation-link",
@@ -2079,7 +2079,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.591700129210949e-05
+          "seconds": 1.5749999874969944e-05
         },
         {
           "case": "evaluation-missing",
@@ -2114,7 +2114,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.120899833040312e-05
+          "seconds": 1.2208998668938875e-05
         },
         {
           "case": "evaluation-novel-dma",
@@ -2151,7 +2151,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.4707999071106315e-05
+          "seconds": 1.412499841535464e-05
         },
         {
           "case": "evaluation-novel-timeout",
@@ -2188,7 +2188,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.4792000001762062e-05
+          "seconds": 1.412499841535464e-05
         },
         {
           "case": "evaluation-queue",
@@ -2234,7 +2234,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.7209000361617655e-05
+          "seconds": 1.5207999240374193e-05
         },
         {
           "case": "evaluation-reset",
@@ -2280,7 +2280,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.5749999874969944e-05
+          "seconds": 1.529200017102994e-05
         },
         {
           "case": "evaluation-stale-error",
@@ -2326,7 +2326,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.937500201165676e-05
+          "seconds": 1.8832997739082202e-05
         },
         {
           "case": "evaluation-temperature",
@@ -2372,7 +2372,7 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.5916997654130682e-05
+          "seconds": 1.570799940964207e-05
         },
         {
           "case": "evaluation-transfer",
@@ -2418,9 +2418,28 @@
           },
           "error": null,
           "partial_usage": null,
-          "seconds": 1.6082998627098277e-05
+          "seconds": 1.5375000657513738e-05
         }
       ]
     }
+  },
+  "run_configuration": {
+    "live": false,
+    "model": null,
+    "provider": null,
+    "prompt_sha256": null,
+    "source_sha256": "d0b754276dcb6120bab59e9991106eb568fee55ede3e10ecb9bb19a88481180f",
+    "dependency_lock_sha256": "bfaaea0df8e007bb2ce35218a2fed0c2dd97615ee2d6a7ccd4d3108b63a561b6",
+    "dependency_versions": {
+      "openai": "2.54.0",
+      "mcp": "1.30.0",
+      "pydantic": "2.14.4"
+    },
+    "ci_revision": null,
+    "input_usd_per_million": null,
+    "output_usd_per_million": null,
+    "max_output_tokens": null,
+    "request_timeout_seconds": null,
+    "max_retries": null
   }
 }

@@ -4,6 +4,7 @@ from pathlib import Path
 
 from aeef.diagnostics import baseline
 from aeef.evaluation import Engine, evaluate
+from aeef.provenance import configuration
 from aeef.providers import configured_provider
 from aeef.validation import validated_agent
 
@@ -25,6 +26,7 @@ def main() -> None:
             {"llm": provider.diagnose, "validated_llm": lambda obs: validated_agent(obs, provider)}
         )
     report = evaluate(args.fixtures, args.split, engines, args.trials)
+    report["run_configuration"] = configuration(args.live, args.input_rate, args.output_rate)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2) + "\n")
     if any(v["metrics"]["execution_errors"] for v in report["engines"].values()):

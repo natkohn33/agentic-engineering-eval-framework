@@ -5,8 +5,8 @@ Date: December 5, 2026. Environment: macOS ARM64, Python 3.12.14.
 ## Executed evidence
 
 - Ruff lint and format checks: passed.
-- Strict mypy over all ten source modules: passed.
-- Pytest: 24 tests passed, including a real official-SDK MCP stdio handshake and tool calls.
+- Strict mypy over all eleven source modules: passed.
+- Pytest: 25 tests passed, including a real official-SDK MCP stdio handshake and tool calls.
 - Bandit source scan: passed with no findings.
 - pip-audit against the hash lock: no known vulnerabilities reported at execution time.
 - Baseline: 18 evaluation cases × 3 trials; accuracy 16/18, failure F1 0.9167, zero false positives,
@@ -24,6 +24,7 @@ A separate review agent used the shared architecture/security/documentation proc
 | Failed second pass discarded incurred first-pass tokens | Carry known partial usage through a sanitized ProviderFailure | 18 failed cases preserve 1800 input / 360 output known tokens |
 | Negative/nonfinite trace values accepted | Finite nonnegative duration constraints | Parameterized negative/NaN/infinity rejection |
 | Missing API usage looked like measured zero | Explicit usage availability and unknown-attempt count | Missing provider usage test |
+| Live report provenance was incomplete | Record model, prompt/source/lock hashes, SDK versions and request settings | Non-secret configuration test |
 | CLI could not supply pricing | Explicit input/output USD-per-million flags | Adapter cost arithmetic mock test |
 
 This is independent agent review plus deterministic verification, not a human audit. The reviewer ran
