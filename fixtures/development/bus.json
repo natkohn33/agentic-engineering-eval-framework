@@ -1,0 +1,29 @@
+{
+  "id": "development-bus",
+  "observation": {
+    "events": [
+      {
+        "id": "e1",
+        "level": "ERROR",
+        "code": "AER_FATAL",
+        "message": "Uncorrectable PCIe completion abort",
+        "active": true
+      }
+    ],
+    "configuration": {
+      "simulator": "aeef-v1",
+      "run": "development"
+    },
+    "trace_ms": [
+      0.5,
+      1.2
+    ]
+  },
+  "expected": {
+    "category": "pcie_error",
+    "supporting_ids": [
+      "e1"
+    ],
+    "should_abstain": false
+  }
+}

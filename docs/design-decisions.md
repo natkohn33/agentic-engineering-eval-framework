@@ -1,0 +1,30 @@
+# Architecture decision records
+
+## ADR 001 — Bounded synthetic domain
+Accepted. Model signal classes and ambiguity rather than emulating a particular accelerator.
+Tradeoff: reproducible failure triage is demonstrable; firmware/kernel competence is not established.
+
+## ADR 002 — Deterministic gate after reasoning
+Accepted. Confidence and persuasive prose are not advancement evidence. The gate admits only
+allowlisted active signatures with valid citations and no competing recognized failure class.
+Tradeoff: unfamiliar but correctly inferred failures will be rejected. This is visible in the dataset.
+
+## ADR 003 — Separate oracle schema and observation interface
+Accepted. The harness alone owns labels. Expected outcomes are authored in scenario specifications,
+not derived by running the classifier. Keep development and evaluation IDs/hashes distinct.
+Tradeoff: both splits were authored in this project and share templates. This is a public regression
+split, not a statistically independent blind benchmark. Future external authors must add a private test.
+
+## ADR 004 — In-process tool use plus MCP transport
+Accepted. The enhanced agent calls the same pure evidence policy exported through MCP. Test the
+stdio protocol separately, keeping serialization failures distinct from diagnostic failures.
+Tradeoff: this is orchestrated agentic reasoning, not an unconstrained autonomous tool-selection agent.
+
+## ADR 005 — Pin official MCP SDK v1 family
+Accepted. Constrain `mcp<2` and lock the tested release. The v1 FastMCP stdio client/server contract is
+covered by an integration test. Upgrade to v2 in a dedicated compatibility PR, not silently.
+
+## ADR 006 — No default live evaluation
+Accepted. Offline CI uses no paid credentials. Explicit model selection and `--live` are required.
+Live workflow uses an environment where the repository owner should configure reviewer approval and
+spending controls. No cost estimate is published without user-supplied token rates.

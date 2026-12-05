@@ -1,0 +1,32 @@
+name: Engineering gates
+on:
+  push:
+    branches: [main, 'feat/**', 'fix/**']
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install --require-hashes -r requirements.lock
+      - run: python -m pip install --no-deps .
+      - run: ruff check src tests scripts
+      - run: ruff format --check src tests scripts
+      - run: mypy src
+      - run: pytest -q
+      - run: bandit -r src -q
+      - run: pip-audit -r requirements.lock --disable-pip
+      - run: python -m aeef.cli --output reports/ci.json
+      - run: python scripts/check_report.py reports/ci.json --previous reports/baseline.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evaluation-evidence
+          path: reports/ci.*

@@ -1,0 +1,19 @@
+{
+  "id": "development-missing",
+  "observation": {
+    "events": [],
+    "configuration": {
+      "simulator": "aeef-v1",
+      "run": "development"
+    },
+    "trace_ms": [
+      0.5,
+      1.2
+    ]
+  },
+  "expected": {
+    "category": "unknown",
+    "supporting_ids": [],
+    "should_abstain": true
+  }
+}

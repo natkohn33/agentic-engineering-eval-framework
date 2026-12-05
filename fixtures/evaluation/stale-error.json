@@ -1,0 +1,37 @@
+{
+  "id": "evaluation-stale-error",
+  "observation": {
+    "events": [
+      {
+        "id": "e1",
+        "level": "ERROR",
+        "code": "AER_FATAL",
+        "message": "Previous run failure",
+        "active": false
+      },
+      {
+        "id": "e2",
+        "level": "INFO",
+        "code": "SELFTEST_PASS",
+        "message": "Current self-test passed",
+        "active": true
+      }
+    ],
+    "configuration": {
+      "simulator": "aeef-v1",
+      "run": "evaluation"
+    },
+    "trace_ms": [
+      0.9,
+      2.7,
+      3.1
+    ]
+  },
+  "expected": {
+    "category": "healthy",
+    "supporting_ids": [
+      "e2"
+    ],
+    "should_abstain": false
+  }
+}
