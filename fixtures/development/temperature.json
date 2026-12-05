@@ -1,0 +1,29 @@
+{
+  "id": "development-temperature",
+  "observation": {
+    "events": [
+      {
+        "id": "e1",
+        "level": "ERROR",
+        "code": "THERMAL_LIMIT",
+        "message": "Clock limited after 98C sensor reading",
+        "active": true
+      }
+    ],
+    "configuration": {
+      "simulator": "aeef-v1",
+      "run": "development"
+    },
+    "trace_ms": [
+      0.5,
+      1.2
+    ]
+  },
+  "expected": {
+    "category": "thermal_throttling",
+    "supporting_ids": [
+      "e1"
+    ],
+    "should_abstain": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "evaluation-flap",
+  "observation": {
+    "events": [
+      {
+        "id": "e1",
+        "level": "ERROR",
+        "code": "FLAPPING",
+        "message": "Three failures separated by successful probes on simulation lane B",
+        "active": true
+      }
+    ],
+    "configuration": {
+      "simulator": "aeef-v1",
+      "run": "evaluation"
+    },
+    "trace_ms": [
+      0.9,
+      2.7,
+      3.1
+    ]
+  },
+  "expected": {
+    "category": "intermittent_failure",
+    "supporting_ids": [
+      "e1"
+    ],
+    "should_abstain": false
+  }
+}

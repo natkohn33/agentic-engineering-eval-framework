@@ -1,0 +1,37 @@
+{
+  "id": "evaluation-healthy-warning",
+  "observation": {
+    "events": [
+      {
+        "id": "e1",
+        "level": "INFO",
+        "code": "SELFTEST_PASS",
+        "message": "All probes passed",
+        "active": true
+      },
+      {
+        "id": "e2",
+        "level": "WARN",
+        "code": "ALLOC_FAIL",
+        "message": "Historical allocation warning",
+        "active": false
+      }
+    ],
+    "configuration": {
+      "simulator": "aeef-v1",
+      "run": "evaluation"
+    },
+    "trace_ms": [
+      0.9,
+      2.7,
+      3.1
+    ]
+  },
+  "expected": {
+    "category": "healthy",
+    "supporting_ids": [
+      "e1"
+    ],
+    "should_abstain": false
+  }
+}

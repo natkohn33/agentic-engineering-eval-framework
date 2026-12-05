@@ -1,0 +1,35 @@
+{
+  "id": "evaluation-conflicting",
+  "observation": {
+    "events": [
+      {
+        "id": "e1",
+        "level": "ERROR",
+        "code": "AER_FATAL",
+        "message": "Fatal bus report",
+        "active": true
+      },
+      {
+        "id": "e2",
+        "level": "ERROR",
+        "code": "DMA_FAULT",
+        "message": "Transfer report",
+        "active": true
+      }
+    ],
+    "configuration": {
+      "simulator": "aeef-v1",
+      "run": "evaluation"
+    },
+    "trace_ms": [
+      0.9,
+      2.7,
+      3.1
+    ]
+  },
+  "expected": {
+    "category": "unknown",
+    "supporting_ids": [],
+    "should_abstain": true
+  }
+}

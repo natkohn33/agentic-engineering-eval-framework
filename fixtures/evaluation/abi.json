@@ -1,0 +1,30 @@
+{
+  "id": "evaluation-abi",
+  "observation": {
+    "events": [
+      {
+        "id": "e1",
+        "level": "ERROR",
+        "code": "ABI_MISMATCH",
+        "message": "Firmware ABI 7 is incompatible with host ABI 5 on simulation lane B",
+        "active": true
+      }
+    ],
+    "configuration": {
+      "simulator": "aeef-v1",
+      "run": "evaluation"
+    },
+    "trace_ms": [
+      0.9,
+      2.7,
+      3.1
+    ]
+  },
+  "expected": {
+    "category": "firmware_driver_mismatch",
+    "supporting_ids": [
+      "e1"
+    ],
+    "should_abstain": false
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "evaluation-reset",
+  "observation": {
+    "events": [
+      {
+        "id": "e1",
+        "level": "ERROR",
+        "code": "RESET_UNEXPECTED",
+        "message": "Reset counter incremented during workload on simulation lane B",
+        "active": true
+      }
+    ],
+    "configuration": {
+      "simulator": "aeef-v1",
+      "run": "evaluation"
+    },
+    "trace_ms": [
+      0.9,
+      2.7,
+      3.1
+    ]
+  },
+  "expected": {
+    "category": "unexpected_reset",
+    "supporting_ids": [
+      "e1"
+    ],
+    "should_abstain": false
+  }
+}
