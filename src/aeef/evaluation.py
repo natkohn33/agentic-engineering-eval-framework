@@ -20,7 +20,13 @@ def ratio(n: int, d: int) -> float | None:
     return n / d if d else None
 
 
-def evaluate(root: Path, split: str, engines: dict[str, Engine], trials: int = 3) -> dict[str, Any]:
+def evaluate(
+    root: Path,
+    split: str,
+    engines: dict[str, Engine],
+    trials: int = 3,
+    on_progress: Callable[[dict[str, Any]], None] | None = None,
+) -> dict[str, Any]:
     if not 1 <= trials <= 20:
         raise ValueError("trials must be 1..20")
     validate_splits(root)
@@ -31,6 +37,8 @@ def evaluate(root: Path, split: str, engines: dict[str, Engine], trials: int = 3
     report: dict[str, Any] = {
         "schema_version": 1,
         "synthetic_only": True,
+        "completed": False,
+        "planned_attempts_per_engine": len(fixtures) * trials,
         "created_at": datetime.now(UTC).isoformat(),
         "python": platform.python_version(),
         "split": split,
@@ -39,7 +47,8 @@ def evaluate(root: Path, split: str, engines: dict[str, Engine], trials: int = 3
         "engines": {},
     }
     for name, engine in engines.items():
-        rows = []
+        rows: list[dict[str, Any]] = []
+        report["engines"][name] = {"metrics": {}, "cases": rows}
         for trial in range(trials):
             for fixture in fixtures:
                 partial_usage = None
@@ -63,7 +72,10 @@ def evaluate(root: Path, split: str, engines: dict[str, Engine], trials: int = 3
                         "seconds": time.perf_counter() - start,
                     }
                 )
-        report["engines"][name] = {"metrics": metrics(rows), "cases": rows}
+                report["engines"][name]["metrics"] = metrics(rows)
+                if on_progress:
+                    on_progress(report)
+    report["completed"] = True
     return report
 
 

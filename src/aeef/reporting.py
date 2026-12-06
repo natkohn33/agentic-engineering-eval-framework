@@ -4,6 +4,8 @@ from typing import Any
 
 
 def regression(previous: dict[str, Any], current: dict[str, Any], engine: str) -> float | None:
+    if not previous.get("completed", True) or not current.get("completed", True):
+        raise ValueError("cannot compare incomplete evaluations")
     if previous["dataset_sha256"] != current["dataset_sha256"]:
         raise ValueError("cannot compare different datasets")
 

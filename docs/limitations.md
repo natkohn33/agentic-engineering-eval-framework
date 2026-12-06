@@ -6,7 +6,8 @@
 - Recommendations and rationale are free text. The gate validates classification support, not every sentence.
 - Traces and configuration are available to the LLM and MCP but baseline classification uses event signals.
 - The workflow uses a fixed two-pass reasoning sequence and one approved validator, not open-ended tool planning.
-- Live provider performance, latency, usage and costs remain unmeasured until an authorized API run occurs.
+- One authorized live run is recorded for `gpt-6.1-terra`; it does not establish generalization to other models or datasets.
+- The unsupported-conclusion metric counts all ranked alternatives, including exploratory unknowns; it is not a top-answer fabrication rate.
 - Mock adapter tests verify orchestration and failure handling; they cannot establish provider compatibility live.
 - The local filesystem is trusted against malicious concurrent writers; file checks have a TOCTOU boundary.
 - MCP operates from a source checkout with development fixtures; a standalone wheel does not bundle fixtures.

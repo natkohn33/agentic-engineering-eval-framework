@@ -65,8 +65,8 @@ times (54 attempts). Timings are local Python wall time, not accelerator perform
 | Approach | Executed benchmark | Exact accuracy | Failure precision | Failure recall | Failure F1 |
 |---|---|---:|---:|---:|---:|
 | Deterministic | Yes, 54 attempts | 88.89% | 100% | 84.62% | 91.67% |
-| LLM-assisted | Not run live | — | — | — | — |
-| Evidence-validated LLM | Not run live | — | — | — | — |
+| LLM-assisted (`gpt-6.1-terra`) | Yes, 54 attempts | 85.19% | 92.31% | 92.31% | 92.31% |
+| Evidence-validated LLM | Yes, 54 attempts | 77.78% | 100% | 84.62% | 91.67% |
 
 Baseline: zero false positives, zero unsupported conclusions, 88.89% abstention accuracy, 100%
 failure-category coverage, and no execution errors. Coverage means at least one correct case in each
@@ -75,6 +75,11 @@ were missed in every trial. Deterministic repeats have zero classification varia
 
 Mock provider tests verify adapter/orchestration behavior. They are **not LLM benchmark results**.
 There is no measured AI accuracy improvement, developer time saving or cost reduction claim.
+The [live report and interpretation](reports/live-gpt61terra-run2.md) preserve all three approaches
+from the same run. All attempts completed without execution errors. The validation gate eliminated
+unsupported outputs under the declared metric but also abstained on healthy cases. Its conservative
+policy reduced accuracy. The unvalidated unsupported rate scores every ranked alternative, not just
+the top diagnosis; it must not be interpreted as a 100% top-answer fabrication rate.
 Development and evaluation fixtures share templates; this public split is a regression corpus, not an
 independently authored blind benchmark. See [metric definitions](docs/evaluation-methodology.md).
 

@@ -52,3 +52,9 @@ CLI reports also record model/provider selection, prompt and source hashes, depe
 installed SDK versions, optional CI revision, token rates and request limits. Never include API keys.
 Provider aliases may change upstream; hashes and explicit model selection improve repeatability but
 do not guarantee bit-identical hosted model output.
+
+CLI progress now writes an atomic checkpoint after each case, with `completed=false` and the planned
+attempt count. Only a finished report has `completed=true`; release and regression gates reject
+partial reports. Live steps time out before the job deadline to allow artifact upload. Progress logs
+contain case IDs, trial numbers and error classes, not observation text or credentials. Use a unique
+output path per concurrent run.

@@ -3,8 +3,8 @@
 **Agentic Engineering Evaluation Framework — Python, MCP, GitHub Actions**
 Built a synthetic device-runtime diagnostic framework with deterministic and LLM-assisted engines,
 evidence validation, controlled MCP tools, reproducible evaluation fixtures and automated regression
-and security gates. Documented coverage limits and separated measured offline results from unrun live
-LLM comparisons. Use the latest validation record to confirm test counts and CI status before submission.
+and security gates. Measured all three approaches across 18 synthetic cases and three trials, documenting the
+validation gate's safety/coverage tradeoff without claiming an AI accuracy improvement. Use the latest validation record to confirm test counts and CI status before submission.
 
 # LinkedIn portfolio description
 
