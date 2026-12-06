@@ -7,7 +7,7 @@ name = "agentic-engineering-eval-framework"
 version = "0.1.0"
 description = "Evidence-gated diagnostics for synthetic accelerator environments"
 requires-python = ">=3.12"
-dependencies = ["pydantic>=2.12,<3", "mcp>=1.25,<2", "openai>=2,<3"]
+dependencies = ["pydantic>=2.12,<3", "mcp>=1.25,<2", "openai>=2,<3", "flask>=3.1,<4"]
 license = "MIT"
 
 [project.optional-dependencies]
@@ -33,3 +33,6 @@ asyncio_default_fixture_loop_scope = "function"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B"]
+
+[tool.vercel]
+entrypoint = "app:app"

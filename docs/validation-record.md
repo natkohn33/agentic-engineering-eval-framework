@@ -56,3 +56,12 @@ gates; the live evaluation step times out before the overall job to leave time f
 Checkpoint follow-up verification: 29 offline tests passed, including MCP stdio, interruption recovery,
 progress output, and rejection of incomplete release/regression evidence. Ruff, formatting, strict
 mypy, Bandit and pip-audit passed. The current baseline report passed its paired regression gate.
+
+## Vercel entry-point correction
+
+Added a real Flask WSGI entry point, explicit Vercel configuration, fixed development-scenario routes,
+and recorded benchmark viewer. All public diagnostic actions use the deterministic engine and need
+no API key. Local verification: 32 tests pass, including every scenario and path/method restrictions;
+lint, formatting, strict types, Bandit, dependency audit and the paired baseline gate pass. Browser
+checks confirm a real boot diagnosis and abstention on conflicting evidence, plus mobile layout.
+Deployment success must be confirmed from the Vercel preview and production URL after publication.

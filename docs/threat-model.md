@@ -20,3 +20,11 @@ fixed fixture reader; external dependency metadata → scanner; PR code → cred
 This is an implementation review and automated adversarial verification, not an external security
 audit. No separate human reviewer has approved release readiness. Review records and actual scanner
 outcomes are maintained in `docs/validation-record.md`.
+
+## Public web boundary
+
+The Vercel web demo exposes fixed synthetic scenarios through GET-only Flask routes. An explicit
+allowlist selects files; no provider calls, shell, arbitrary input, path parameter passthrough or
+remediation is exposed. Integration tests exercise every scenario and verify path/method rejection,
+CSP/nosniff headers, and that no OpenAI client is instantiated. Browser rendering uses textContent for
+untrusted log text and template autoescaping. Live paid evaluation stays in the manual GitHub workflow.
