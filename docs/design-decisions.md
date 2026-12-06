@@ -28,3 +28,12 @@ covered by an integration test. Upgrade to v2 in a dedicated compatibility PR, n
 Accepted. Offline CI uses no paid credentials. Explicit model selection and `--live` are required.
 Live workflow uses an environment where the repository owner should configure reviewer approval and
 spending controls. No cost estimate is published without user-supplied token rates.
+
+## ADR 007 — A bounded WSGI web entry point for Vercel
+Accepted after Vercel's Python auto-detection failed with PYTHON_ENTRYPOINT_NOT_FOUND. Export the
+Flask app through root app.py and declare tool.vercel.entrypoint and framework explicitly. The public
+surface runs the existing deterministic classifier on 16 allowlisted development fixtures and shows
+measured live-run metrics. It exposes no paid provider, arbitrary payload/path, shell, MCP transport,
+repair, or evaluation execution route. Serve native HTML/CSS/JS rather than add an unrelated JS build.
+Package templates with the Python application; explicitly include development fixtures and the fixed
+report in the Vercel bundle. Hash-lock runtime dependencies separately from development tools.

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore synthetic device failures and recorded AI diagnostic evaluation results.">
+  <title>Engineering diagnostics</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/demo.js" defer></script>
+</head>
+<body>
+  <header class="page header">
+    <a class="brand" href="/">Engineering diagnostics</a>
+    <nav aria-label="Main navigation">
+      <a href="#results">Measured results</a>
+      <a href="https://github.com/natkohn33/agentic-engineering-eval-framework">GitHub</a>
+    </nav>
+  </header>
+  <main class="page">
+    <section class="intro">
+      <h1>Evidence before conclusions.</h1>
+      <p>Explore synthetic device failures and inspect a reproducible diagnostic result.</p>
+    </section>
+    <div class="workspace">
+      <aside class="scenarios" aria-labelledby="scenario-heading">
+        <h2 id="scenario-heading">Synthetic scenarios</h2>
+        <div class="scenario-list">
+          {% for id, label in scenarios.items() %}
+          <button class="scenario{% if loop.first %} selected{% endif %}" data-scenario="{{ id }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ label }}</button>
+          {% endfor %}
+        </div>
+      </aside>
+      <section class="diagnostics" aria-labelledby="current-scenario">
+        <h2 id="current-scenario">Boot failure</h2>
+        <pre id="device-log" aria-label="Synthetic device logs">Loading synthetic evidence…</pre>
+        <button class="run" id="run-diagnostic" disabled>Run diagnostic</button>
+        <div class="result" aria-live="polite" aria-atomic="true">
+          <h2>Diagnostic result</h2>
+          <div id="diagnosis"><p class="muted">Choose a scenario and run the deterministic diagnostic.</p></div>
+        </div>
+      </section>
+    </div>
+    <section class="comparison" id="results" aria-labelledby="comparison-heading">
+      <h2 id="comparison-heading">Measured comparison</h2>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th scope="col">Approach</th><th scope="col">Accuracy</th><th scope="col">Mean time</th></tr></thead>
+          <tbody>
+            {% for row in results %}
+            <tr><th scope="row">{{ row.name }}</th><td>{{ '%.1f'|format(row.accuracy * 100) }}%</td><td>{% if row.seconds_mean < 0.001 %}&lt;0.001s{% else %}{{ '%.2f'|format(row.seconds_mean) }}s{% endif %}</td></tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+      <p class="caption">Recorded GPT-6.1 Terra evaluation · 18 synthetic cases · 3 trials. These are recorded results, not live AI calls.</p>
+    </section>
+  </main>
+  <footer class="page footer">Synthetic environment. No real hardware or proprietary data.</footer>
+</body>
+</html>

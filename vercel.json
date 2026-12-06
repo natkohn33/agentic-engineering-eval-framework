@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "flask",
+  "installCommand": "pip install --require-hashes -r requirements-web.lock && pip install --no-deps .",
+  "functions": {
+    "app.py": {
+      "maxDuration": 10,
+      "includeFiles": "{fixtures/development/**,reports/live-gpt61terra-run2.json,src/aeef/templates/**}"
+    }
+  }
+}

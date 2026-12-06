@@ -37,6 +37,12 @@ them in a second call, invokes an approved evidence-validation function and abst
 missing or conflicting. The same validation function is exposed through a local MCP server. The
 workflow is fixed orchestration, not an unconstrained autonomous tool-selection loop.
 
+## Browser demo
+
+The Vercel deployment runs the existing deterministic diagnostic engine on allowlisted synthetic
+scenarios and displays the recorded comparison. It needs no API key and makes no live AI calls.
+See [web deployment](docs/web-demo.md) for the entry point, local launch and security boundary.
+
 ## Install and reproduce
 
 Use Python 3.12 and a source checkout. Commands assume the repository root as the working directory.
