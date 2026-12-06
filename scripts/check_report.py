@@ -11,6 +11,8 @@ parser.add_argument("report", type=Path)
 parser.add_argument("--previous", type=Path)
 args = parser.parse_args()
 report = json.loads(args.report.read_text())
+if report.get("completed", True) is not True:
+    raise SystemExit("incomplete evaluation cannot pass release gates")
 for engine, result in report["engines"].items():
     metrics = result["metrics"]
     if engine == "deterministic":

@@ -28,9 +28,9 @@ A separate review agent used the shared architecture/security/documentation proc
 | CLI could not supply pricing | Explicit input/output USD-per-million flags | Adapter cost arithmetic mock test |
 
 This is independent agent review plus deterministic verification, not a human audit. The reviewer ran
-18 earlier tests; the final 24-test run includes the corrections. No actual live model benchmark was
-executed: `OPENAI_API_KEY` is not configured in this environment. Live compatibility and comparative
-accuracy/latency/cost remain unverified. No model improvement is claimed.
+18 earlier tests; the final 25-test offline run included the corrections. At that initial checkpoint, no live
+benchmark had been executed because credentials were not yet configured. The subsequent authorized
+live run is recorded below. No model improvement is claimed.
 
 ## Release status
 
@@ -38,3 +38,21 @@ Implementation is suitable for a portfolio review candidate after CI verificatio
 hardware-ready release. GitHub CI and merge state must be checked on the actual PR head; this local
 record alone does not establish remote CI success. Branch protection and live-environment reviewers
 are owner-controlled settings, not configured by this implementation.
+
+## Live validation follow-up
+
+The updated GitHub secret authenticated successfully. Attempt 2 of workflow run 47584662890 completed
+on December 5, 2026 (America/Chicago), using gpt-6.1-terra at source revision
+5c890a909a85ca7159ba359d5f62898819efea10. All three approaches produced 54 outcomes each with zero
+execution errors. Exact accuracy: deterministic 88.89%, LLM 85.19%, validated LLM 77.78%. The raw report
+and detailed interpretation are in reports/live-gpt61terra-run2.json and its Markdown companion.
+Source hash, all case/trial keys, expected outcomes and all metrics were recomputed/verified before
+publication. No live results are attributed to the later checkpoint implementation without rerunning.
+
+A follow-up adds per-case progress and atomic incomplete-report checkpoints after the live run
+exposed the absence of intermediate visibility. Incomplete reports cannot pass release/regression
+gates; the live evaluation step times out before the overall job to leave time for upload.
+
+Checkpoint follow-up verification: 29 offline tests passed, including MCP stdio, interruption recovery,
+progress output, and rejection of incomplete release/regression evidence. Ruff, formatting, strict
+mypy, Bandit and pip-audit passed. The current baseline report passed its paired regression gate.

@@ -10,7 +10,10 @@ initial proposal and applies a deterministic evidence gate. The agent cannot aut
 
 The central tradeoff is visible on novel prose-only failures: policy-based validation can reject a
 correct semantic inference. That is a deliberate coverage cost, not proof that more agents improve
-accuracy. Only actual live evaluations can establish whether the extra reasoning calls add value.
+accuracy. The first live run scored 85.19% for unvalidated reasoning and 77.78% after validation, compared with
+88.89% for rules. The gate reduced unsupported outputs under the declared metric to zero but abstained
+on healthy cases. The added calls did not improve exact-category accuracy on this corpus. See the
+raw live report for per-case outcomes and timing.
 
 Developer productivity is supported by reusable review/triage skills, a bounded MCP interface and
 credential-free CI. Correctness is supported by independently authored expectations, adversarial tests
