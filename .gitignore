@@ -228,3 +228,5 @@ __marimo__/
 .ruff_cache/
 reports/ci.*
 reports/live.*
+
+.netlify/

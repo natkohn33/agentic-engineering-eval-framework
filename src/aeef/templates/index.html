@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Explore synthetic device failures and recorded AI diagnostic evaluation results.">
   <title>Engineering diagnostics</title>
-  <link rel="stylesheet" href="/style.css">
-  <script src="/demo.js" defer></script>
+  <link rel="stylesheet" href="{{ base_path|default('') }}/style.css">
+  <script src="{{ base_path|default('') }}/demo.js" defer></script>
 </head>
-<body>
+<body data-base="{{ base_path|default('') }}" data-static="{{ 'true' if static_mode else 'false' }}">
   <header class="page header">
-    <a class="brand" href="/">Engineering diagnostics</a>
+    <a class="brand" href="{{ base_path|default('') }}/">Engineering diagnostics</a>
     <nav aria-label="Main navigation">
       <a href="#results">Measured results</a>
       <a href="https://github.com/natkohn33/agentic-engineering-eval-framework">GitHub</a>
@@ -20,6 +20,7 @@
     <section class="intro">
       <h1>Evidence before conclusions.</h1>
       <p>Explore synthetic device failures and inspect a reproducible diagnostic result.</p>
+      {% if static_mode %}<p class="caption">Interactive walkthrough: diagnoses are generated from the Python baseline at build time. No live server or AI call runs when you click.</p>{% endif %}
     </section>
     <div class="workspace">
       <aside class="scenarios" aria-labelledby="scenario-heading">
@@ -33,10 +34,10 @@
       <section class="diagnostics" aria-labelledby="current-scenario">
         <h2 id="current-scenario">Boot failure</h2>
         <pre id="device-log" aria-label="Synthetic device logs">Loading synthetic evidence…</pre>
-        <button class="run" id="run-diagnostic" disabled>Run diagnostic</button>
+        <button class="run" id="run-diagnostic" disabled>{{ 'View diagnosis' if static_mode else 'Run diagnostic' }}</button>
         <div class="result" aria-live="polite" aria-atomic="true">
           <h2>Diagnostic result</h2>
-          <div id="diagnosis"><p class="muted">Choose a scenario and run the deterministic diagnostic.</p></div>
+          <div id="diagnosis"><p class="muted">{{ 'Choose a scenario and view its saved diagnostic result.' if static_mode else 'Choose a scenario and run the deterministic diagnostic.' }}</p></div>
         </div>
       </section>
     </div>
