@@ -37,3 +37,12 @@ measured live-run metrics. It exposes no paid provider, arbitrary payload/path, 
 repair, or evaluation execution route. Serve native HTML/CSS/JS rather than add an unrelated JS build.
 Package templates with the Python application; explicitly include development fixtures and the fixed
 report in the Vercel bundle. Hash-lock runtime dependencies separately from development tools.
+
+## ADR 008 — Static Netlify walkthrough
+Accepted. Netlify serves a static export of the 16 fixed development scenarios and baseline outputs.
+The export invokes the existing Python engine at build time and publishes observation-only JSON,
+never fixture truth or evaluation inputs. The UI explicitly labels saved diagnoses; it does not
+claim a request-time Python execution. Relative deployment prefixes are validated and applied to
+all assets and JSON requests. Vercel retains the request-time Flask version. Failure scenario:
+a subpath deployment must not fetch the portfolio root's assets or silently present SPA HTML as JSON.
+Adversarial counterexample: an injection fixture remains text, with no dynamic HTML or tool execution.
